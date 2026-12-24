@@ -1,0 +1,6 @@
+{
+  "name": "L'UODAIS — TopMarket8 | Kaspi.kz",
+  "description": "Парфюмерное масло для волос L'UODAIS Hair Care Fragrance Essential Oil в официальном магазине TopMarket8 на Kaspi.kz. Стойкий шлейф, салонная гладкость и блеск без утяжеления.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
